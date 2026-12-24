@@ -1,0 +1,16 @@
+name = "telegram-course-bot"
+main = "src/index.js"
+compatibility_date = "2026-12-13"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "telegram-course-bot"
+database_id = "16b7a123-c71c-42d2-bc2f-910e606b7df6"
+migrations_dir = "migrations"
+
+[vars]
+ADMIN_GROUP_ID = "-1005869223119"
+LESSON_SOURCE_CHAT_ID = "-1005867568671"
+
+[observability]
+enabled = true
