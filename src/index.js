@@ -20,12 +20,12 @@ const PAYMENT_INFO = `
 <b>💳 Payment Info</b>
 ━━━━━━━━━━━━━━━━━━
 <b>KBZPay</b>
-📱 <b>Phone:</b> <code>0943046049</code>
-👤 <b>Name:</b> <b>Lme Shein</b>
+📱 <b>Phone:</b> <code>Your Number</code>
+👤 <b>Name:</b> <b>Your Name</b>
 ━━━━━━━━━━━━━━━━━━
 <b>Wave Pay</b>
-📱 <b>Phone:</b> <code>0943046049</code>
-👤 <b>Name:</b> <b>Thwin Ko Ko Zaw</b>
+📱 <b>Phone:</b> <code>Your Number</code>
+👤 <b>Name:</b> <b>Your Name</b>
 ━━━━━━━━━━━━━━━━━━
 🧾 ငွေလွှဲပြီးပါက <b>ပြေစာ (Screenshot)</b> ကို ဒီ Chat ထဲသို့ ပြန်ပို့ပေးပါ။
 `.trim();
